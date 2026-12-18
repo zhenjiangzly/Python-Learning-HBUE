@@ -20,4 +20,10 @@
 
 如果发现答案有误，可以[留言指出](https://github.com/zhenjiangzly/Python-Learning-HBUE/issues/new)。写清文件名、题号和你认为有问题的地方就行。想直接修改文件的同学可以参考[贡献指南](./CONTRIBUTING.md)。
 
-本项目采用 [MIT 许可证](./LICENSE)。课件、参考书等第三方资料的版权归原作者或相应权利人所有。
+## 许可
+
+- 原创代码（含笔记中的示例程序）采用 [MIT 许可证](./LICENSE)。
+- 原创笔记、自编习题和文字解析采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans)。可以商用，分享时请署名、附上许可链接并注明改动。公开分享改编稿时须按相同方式授权。
+- 课件、教材、他人编写的题目等第三方资料不在上述授权范围内。
+
+具体范围和署名示例见[学习资料许可说明](./LICENSE-CONTENT.md)。
