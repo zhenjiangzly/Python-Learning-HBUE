@@ -11,9 +11,9 @@ elif c == "*":
 elif c == "/":
     if b == 0:
         print("除数不能为0")
-        exit()
+        raise SystemExit
     result = a / b
 else:
     print("输入错误")
-    exit()
+    raise SystemExit
 print(f"{a:g}{c}{b:g}={result:.2f}")
