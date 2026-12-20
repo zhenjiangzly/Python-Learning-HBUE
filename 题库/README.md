@@ -2,6 +2,8 @@
 
 各文件先列题目，文末展开答案。分章题已调整选项顺序，请用同一版本的答案核对。
 
+发现题目或答案有误，可以[留言注明文件名和题号](https://github.com/zhenjiangzly/Python-Learning-HBUE/issues/new?template=correction.md)。如果这学期的考查内容有变化，也可以[简单说明变化](https://github.com/zhenjiangzly/Python-Learning-HBUE/issues/new?template=course.md)，或[补充可公开分享的课件和题库](https://github.com/zhenjiangzly/Python-Learning-HBUE/issues/new?template=materials.md)。
+
 ## 分章选择题
 
 - [01-基本语法元素-选择题](./01-基本语法元素-选择题.md)
