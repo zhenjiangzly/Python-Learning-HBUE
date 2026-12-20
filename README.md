@@ -18,7 +18,13 @@
 
 ## 纠错与补充
 
-如果发现答案有误，可以[留言指出](https://github.com/zhenjiangzly/Python-Learning-HBUE/issues/new)。写清文件名、题号和你认为有问题的地方就行。想直接修改文件的同学可以参考[贡献指南](./CONTRIBUTING.md)。
+我是湖经 2024 级的学生。各学期的课程内容和考试范围可能有变化，复习时请以任课老师的说明为准。
+
+- [补充课件、题库或笔记](https://github.com/zhenjiangzly/Python-Learning-HBUE/issues/new?template=materials.md)时，请注明学期和来源，只上传有权公开分享的资料。
+- 如果这学期的题型或考试范围有变化，可以[留言说说有哪些不同](https://github.com/zhenjiangzly/Python-Learning-HBUE/issues/new?template=course.md)，不用上传文件。
+- 如果发现题目或答案有误，可以[指出问题](https://github.com/zhenjiangzly/Python-Learning-HBUE/issues/new?template=correction.md)，写清文件名和题号就行。
+
+想直接修改文件的同学可以参考[贡献指南](./CONTRIBUTING.md)。
 
 ## 许可
 
